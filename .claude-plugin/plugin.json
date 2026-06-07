@@ -1,0 +1,6 @@
+{
+  "name": "stock-analysis",
+  "description": "个股分析插件：实时行情获取、K线数据、技术指标分析",
+  "version": "0.1.0",
+  "author": { "name": "caoyuxing" }
+}
